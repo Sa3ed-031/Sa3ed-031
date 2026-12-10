@@ -16,8 +16,8 @@
 
 - 💻 Front-End Developer building fast, responsive websites and web apps with **React**, **Next.js** and **TypeScript**
 - 🎓 Software Engineering student at **Homs University**
-- 🚀 Latest: a reusable **Next.js landing page template**, where a new page takes three config files
-- 🔥 Currently converting my **QR digital menu** project to TypeScript
+- 🚀 Latest: **Narenj**, a QR digital menu where customers scan the table QR, browse and order via WhatsApp
+- 🔥 Currently rebuilding the **Al-Noor Institute** landing page as a full system with **Next.js**
 - 🤝 Open to **freelance projects** and **full-time roles**
 
 ---
@@ -25,7 +25,7 @@
 ### Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,redux,materialui,firebase,vite,githubactions,git,github,vscode&perline=8" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,redux,materialui,vite,githubactions,git,github,figma,vscode&perline=8" />
 </p>
 
 ---
@@ -34,13 +34,16 @@
 
 | Project | Description | Stack | Links |
 |---|---|---|---|
-| **Landing Template** | Reusable landing page template: a new page takes three typed config files (theme, fonts, content). RTL & LTR, auto-deploy with GitHub Actions | Next.js, TypeScript, Tailwind, Motion | [Live](https://sa3ed-031.github.io/menu-landing/) · [Code](https://github.com/Sa3ed-031/landing-template) |
+| **Narenj** | QR digital menu demo for a café: customers scan the table QR, browse the menu and send their order to WhatsApp (dine-in, pickup or delivery) | React, TypeScript, Tailwind, Motion | [Live](https://sa3ed-031.github.io/narenj-menu/) |
+| **Landing Template** | Reusable landing page template: a new page takes three typed config files (theme, fonts, content). RTL & LTR, auto-deploy with GitHub Actions | Next.js, TypeScript, Tailwind, Motion | [Live](https://sa3ed-031.github.io/landing-template/) · [Code](https://github.com/Sa3ed-031/landing-template) |
+| **Al-Noor Institute** | Landing page for a training institute, built from a Figma design, with an adaptive navbar and scroll animations | React, Tailwind, AOS | [Live](https://sa3ed-031.github.io/education-landing-react/) · [Code](https://github.com/Sa3ed-031/education-landing-react) |
+| **Kanban Board** | Drag-and-drop task board I built to learn TypeScript in strict mode, with a typed reducer and localStorage persistence | React, TypeScript, Tailwind | [Live](https://sa3ed-031.github.io/kanban-board-ts/) · [Code](https://github.com/Sa3ed-031/kanban-board-ts) |
 | **Tech Insight** | Tech blog powered by the DEV Community API, with list & grid views, filters, bookmarks and light/dark mode | React, React Router, Context API, CSS Modules | [Live](https://sa3ed-tech-insights-articles.netlify.app) · [Code](https://github.com/Sa3ed-031/tech-insight-articles) |
 | **Rennello** | Platform connecting customers with local workshops, with role-based access (team of 6) | React, Redux, Tailwind, MUI | Private team project |
 | **Archi Carpenter** | Responsive business website concept with an interactive map and animations | React, Leaflet, GSAP | [Live](https://sa3ed-archi-carpenter.netlify.app) · [Code](https://github.com/Sa3ed-031/Archi-Carpenter) |
-| **WhatsApp UI Clone** | Chat app with private chats, groups and broadcast messaging, running in the browser | React, MUI | [Live](https://sa3ed-chatsapp.netlify.app) · [Code](https://github.com/Sa3ed-031/whatsapp-clone) |
-| **Portfolio** | My personal portfolio with project filters, flip cards and a working contact form | React, Tailwind, Motion, EmailJS | [Live](https://sa3ed-031.github.io) · [Code](https://github.com/Sa3ed-031/sa3ed-031.github.io) |
-| **ZMovie** | Movie & TV discovery platform with search, filters, trailers and a watchlist | React, Tailwind, Axios, MUI | [Code](https://github.com/Sa3ed-031/zmovie) |
+| **Portfolio** | My personal portfolio with project filters, a scroll-aware navbar and a working contact form | React, Tailwind, Motion, EmailJS | [Live](https://sa3ed-031.github.io) · [Code](https://github.com/Sa3ed-031/Sa3ed-031.github.io) |
+
+More: [WhatsApp UI Clone](https://github.com/Sa3ed-031/whatsapp-clone) · [ZMovie](https://github.com/Sa3ed-031/zmovie)
 
 ---
 
